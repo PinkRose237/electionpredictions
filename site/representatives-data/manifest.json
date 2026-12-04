@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "sources": {
     "congress": "https://github.com/unitedstates/congress-legislators",
     "openstates": "https://github.com/openstates/people",
@@ -29,7 +29,7 @@
     "la": 152,
     "ma": 1196,
     "md": 201,
-    "me": 847,
+    "me": 884,
     "mi": 5299,
     "mn": 214,
     "mo": 201,
