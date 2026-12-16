@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "sources": {
     "congress": "https://github.com/unitedstates/congress-legislators",
     "openstates": "https://github.com/openstates/people",
@@ -11,7 +11,7 @@
     "ar": 144,
     "as": 1,
     "az": 104,
-    "ca": 2801,
+    "ca": 2796,
     "co": 738,
     "ct": 198,
     "dc": 15,
