@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "sources": {
     "congress": "https://github.com/unitedstates/congress-legislators",
     "openstates": "https://github.com/openstates/people",
     "civicpatch": "https://github.com/CivicPatch/open-data"
   },
   "states": {
-    "ak": 63,
+    "ak": 65,
     "al": 155,
     "ar": 146,
     "as": 1,
@@ -19,7 +19,7 @@
     "fl": 192,
     "ga": 256,
     "gu": 1,
-    "hi": 108,
+    "hi": 112,
     "ia": 158,
     "id": 568,
     "il": 199,
